@@ -1,0 +1,29 @@
+<html>
+  <head><title>memasukan bilangan</title></head>
+  <body>
+    <p>
+      <script language="javaScript">
+ function jumlah() 
+ {
+          var bil1 = parseFloat(document.fform.bil1.value);
+          if (isNaN(bil1)) 
+          bil1 = 0.0;
+          var bil2 = parseFloat(document.fform.bil2.value);
+          if (isNaN(bil2)) bil2 = 0.0;
+          var hasil = bil1 + bil2;
+          alert("Hasil penjumlahan = " + hasil);
+        }
+    
+      </script></p>
+    <form name="ffrom">
+      <h1><br>memasukan data lewar keyboard</h1>
+      <pre>
+                    Bilangan pertama:<input type="text" size="11" name="bil1">
+                    Bilangan kedua :<input type="text" size="11" name="bil2">
+                </PRE>
+      <p>
+        <input type="button" value="jumlahkan" onclick="jumlah()">
+        <input type="reset" value="ulang">
+    </form>
+  </body>
+</html>

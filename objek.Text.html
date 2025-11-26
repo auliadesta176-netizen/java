@@ -1,0 +1,38 @@
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latihan Dengan Objek</title>
+    <script language="JavaScript">
+      function radio_box() {
+        // Ambil nilai dari form
+        var namastr = document.fform.nama.value;
+        var alamatstr = document.fform.alamat.value;
+
+        // Masukkan nilai ke dalam output field
+        document.fform.onama.value = namastr;
+        document.fform.oalamat.value = alamatstr;
+      }
+    </script>
+  </head>
+  <body>
+    <form name="fform">
+      <h1>Memasukkan Data dengan Objek</h1>
+      <hr />
+      <pre>
+Nama Anda: <input type="text" size="11" name="nama">
+Alamat: <input type="text" size="25" name="alamat">
+        </pre>
+      <br />
+      <!-- Button untuk memicu fungsi JavaScript -->
+      <input type="button" value="Kirim" onclick="radio_box()" />
+      <input type="reset" value="Ulang" />
+
+      <h3>Output</h3>
+      <pre>
+Jadi nama Anda adalah: <input type="text" size="11" name="onama" readonly>
+Alamat Anda di: <input type="text" size="25" name="oalamat" readonly>
+        </pre>
+    </form>
+  </body>
+</html>

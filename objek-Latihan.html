@@ -1,0 +1,87 @@
+<html>
+  <head>
+    <title>Data Mahasiswa</title>
+    <script>
+      function kirim() {
+        document.getElementById("o_nim").value =
+          document.getElementById("nim").value;
+        document.getElementById("o_nama").value =
+          document.getElementById("nama").value;
+
+        // jenis kelamin (radio)
+        let jk = document.querySelector('input[name="jk"]:checked');
+        document.getElementById("o_jk").value = jk ? jk.value : "";
+
+        // agama (select)
+        document.getElementById("o_agama").value =
+          document.getElementById("agama").value;
+
+        // status (radio)
+        let st = document.querySelector('input[name="status"]:checked');
+        document.getElementById("o_status").value = st ? st.value : "";
+
+        // jurusan (select)
+        document.getElementById("o_jurusan").value =
+          document.getElementById("jurusan").value;
+
+        // komentar
+        document.getElementById("o_ket").value =
+          document.getElementById("ket").value;
+      }
+    </script>
+  </head>
+
+  <body style="background: #b2e2a6; font-family: Arial; padding: 20px">
+    <h2>Data Mahasiswa</h2>
+    <hr />
+
+    <!-- INPUT -->
+    NIM : <input type="text" id="nim" /><br /><br />
+    Nama : <input type="text" id="nama" /><br /><br />
+
+    Jenis Kelamin :
+    <input type="radio" name="jk" value="Laki-Laki" /> Laki-Laki
+    <input type="radio" name="jk" value="Perempuan" /> Perempuan <br /><br />
+
+    Agama :
+    <select id="agama">
+      <option>Islam</option>
+      <option>Kristen</option>
+      <option>Hindu</option>
+      <option>Buddha</option>
+    </select>
+    <br /><br />
+
+    Status :
+    <input type="radio" name="status" value="Menikah" /> Menikah
+    <input type="radio" name="status" value="Belum Menikah" /> Belum Menikah
+    <br /><br />
+
+    Jurusan :
+    <select id="jurusan">
+      <option>Teknik Informatika</option>
+      <option>Sistem Informasi</option>
+      <option>DKV</option>
+    </select>
+    <br /><br />
+
+    Komentar :<br />
+    <textarea id="ket" rows="3" cols="30"></textarea>
+    <br /><br />
+
+    <button onclick="kirim()">KIRIM</button>
+    <hr />
+
+    <!-- OUTPUT -->
+    <h3>OUTPUT</h3>
+
+    NIM : <input type="text" id="o_nim" /><br /><br />
+    Nama : <input type="text" id="o_nama" /><br /><br />
+    Jenis Kelamin : <input type="text" id="o_jk" /><br /><br />
+    Agama : <input type="text" id="o_agama" /><br /><br />
+    Status : <input type="text" id="o_status" /><br /><br />
+    Jurusan : <input type="text" id="o_jurusan" /><br /><br />
+    Komentar :<br />
+    <textarea id="o_ket" rows="3" cols="30"></textarea>
+  </body>
+</html>
